@@ -2,10 +2,11 @@
 name = "sql-syncer"
 version = "0.1.0"
 edition = "2021"
+resolver = "2"
 
 [dependencies]
 dotenv = "0.15"
-tiberius = "0.12"
+tiberius = { version="0.12", features = ["time", "tds73"] }
 anyhow = "1.0"
 tokio = { version = "1.48", features = ["full"] }
 tokio-util = { version = "0.7", features = ["compat"] }
